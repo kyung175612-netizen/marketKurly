@@ -42,7 +42,7 @@
         </header>
         <main>
             <h1>회원가입</h1>
-            <form action="#" method="post" id="join_frm"></form>
+            <form action="#" method="post" id="join_frm">
                 <div class="law">
                     <h2>인터넷 쇼핑몰 『 웹컬리 사이버 몰』회원 약관</h2>
                     <dl>
@@ -92,14 +92,15 @@
                     <dt>주소<span class="important">*</span></dt>
                     <dd>
                         <a href="#" class="address">주소 검색</a>
-                        <p>배송지에 따라 상품 정보가 달라질 수 있습니다</p>
+                        <p>배송지에 따라 상품 정보가 달라질 수 있습니다.</p>
                     </dd>
                     <!-- 성별 -->
                     <dt>성별</dt>
                     <dd><!-- 선택(radio) name이 값이 아닌 서버그룹명 -->
                         <input type="radio" name="gender" value="male" id="male">
                         <label for="male">남자</label>
-                        <input type="radio" name="gender" value="female" id="female">
+                        <input type="radio" name="gender" value="female" id="female" checked>
+                        <!-- 같은 그룹(선택양식의 name) 기준으로 checked는 주 고객(페르소나)에 맞춰서 기본선택상태 권장. 한 페이지 기준은 autofocus. -->
                         <label for="female">여자</label>
                         <input type="radio" name="gender" vaule="gender_none" id="gender_none">
                         <label for="gender_none">선택안함</label>
@@ -115,6 +116,7 @@
                     </dd>
                 </dl>
                 <p><button type="button" id="join_btn">가입하기</button></p>
+            </form>
         </main>
     </div>
 </body>

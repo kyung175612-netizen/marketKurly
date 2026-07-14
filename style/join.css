@@ -1,39 +1,163 @@
 /* join.css */
-#wrap main {}
-#wrap main h1 {}
-#wrap main #join_frm {}
+#wrap main {
+    width: var(--width-container-sm);
+    margin:0 auto;
+}
+#wrap main h1 {text-align: center; font-weight: var(--font-weight-semibold);}
+#wrap main #join_frm {margin: var(--spacing-lg) 0;}
 /* ------------------------------회원가입약관 */
-#wrap main #join_frm .law {}
+#wrap main #join_frm .law {
+    background-color: var(--bg-disable);
+    padding: var(--spacing-md);
+    height: 159px; overflow: auto;
+}
+#wrap main #join_frm .law * {
+    font-size: var(--font-size-xs);
+    line-height: var(--line-height-md);
+}
 #wrap main #join_frm .law h2 {}
-#wrap main #join_frm .law dl {}
+#wrap main #join_frm .law dl {
+    
+}
 #wrap main #join_frm .law dl dt {}
 #wrap main #join_frm .law dl dt dd {}
 /* ------------------------------회원가입정보 */
-#wrap main #join_frm .join_list {}
-#wrap main #join_frm .join_list dt {}
-#wrap main #join_frm .join_list dt .important {} /* 필수표시 */
-#wrap main #join_frm .join_list dd {}
+#wrap main #join_frm .join_list {
+    display: flex;
+    flex-flow: row wrap;
+}
+#wrap main #join_frm .join_list dt {
+    width: var(--width-title);
+    font-size: var(--font-size-sm);
+}
+#wrap main #join_frm .join_list dt .important {
+    color: var(--color-warning);
+    font-size: var(--font-size-xs);
+} /* 필수표시 */
+#wrap main #join_frm .join_list dd {
+    margin-bottom: var(--spacing-sm);
+    /* width: 490px; */
+    /* width:calc(640px - 150px) */ /* 공백필수 */
+    /* css 값 계산 시 calc() 함수를 활용해서 계산 가능 */
+    /* calc() 함수 작성 시 주의할 점:산술연산자 좌/우 한칸 공백필요 */
+    width: calc(100% - 150px);
+    /* 부모(100%) 너비에서 형제 150px을 뺀 나머지 값을 dd에 적용 */
+    position: relative;
+}
+/* 버튼 공통 디자인 */
+#wrap main #join_frm .join_list dd button {
+    position: absolute; right:0; top:0;
+}
+/* ------------------------------아이디~휴대폰 공통 디자인 */
+#wrap main #join_frm .join_list dd > input[placeholder] {
+    width: var(--width-input);
+    height: var(--height-button);
+    font-size: var(--font-size-xs);
+    color: var(--bg-disable);
+    border:1px solid var(--border-color);
+    border-radius: var(--radius-xs);
+    margin-bottom: var(--spacing-sm);
+    padding: var(--spacing-sm);
+}
 /* ------------------------------아이디, 비밀번호 확인 */
 #wrap main #join_frm .join_list dd #id  {}
-#wrap main #join_frm .join_list dd #double_check  {}
+#wrap main #join_frm .join_list dd #double_check  {
+    background-color: var(--color-primary);
+    color:var(--bg-basic);
+    width: var(--width-button);
+    height: var(--height-button);
+    border-radius: var(--radius-xs);
+    font-size: var(--font-size-xs);
+    /* position: absolute; right: 0; */
+}
 #wrap main #join_frm .join_list dd #secret  {}
 /* ------------------------------이름~이메일 */
 #wrap main #join_frm .join_list dd #name  {}
 #wrap main #join_frm .join_list dd #mail  {}
 /* ------------------------------휴대폰 */
-#wrap main #join_frm .join_list dd #telecom  {}
-#wrap main #join_frm .join_list dd #phnumber  {}
-#wrap main #join_frm .join_list dd #one_num  {}
+#wrap main #join_frm .join_list dd #telecom  {
+    background-image: url(../images/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: 85% center;
+    width: 40px;
+    height: 40px;
+    border:1px solid var(--border-color);
+    border-radius: var(--radius-xs);
+    font-size: var(--font-size-xs);
+    padding-left: var(--spacing-xs);
+    margin-right: var(--spacing-sm);
+}
+#wrap main #join_frm .join_list dd #phnumber  {
+    width: 245px;
+}
+#wrap main #join_frm .join_list dd #one_num  {
+    background-color: var(--bg-disable);
+    color:var(--bg-basic);
+    width: var(--width-button);
+    height: var(--height-button);
+    border-radius: var(--radius-xs);
+    font-size: var(--font-size-xs);
+    /* position: absolute; right: 0; */
+}
 /* ------------------------------주소 */
-#wrap main #join_frm .join_list dd .address  {}
-#wrap main #join_frm .join_list dd p  {}
+#wrap main #join_frm .join_list dd .address  {
+    border:1px solid var(--color-primary);
+    width: 300px; line-height: 40px;
+    display: block;
+    border-radius: var(--radius-xs);
+    font-size: var(--font-size-xs);
+    background-color: var(--bg-basic);
+    text-align: center;
+    margin-bottom: 6px;
+}
+#wrap main #join_frm .join_list dd p  {
+    font-size: var(--font-size-sm);
+}
 /* ------------------------------성별 */
-#wrap main #join_frm .join_list dd input[name=gender] {}
-#wrap main #join_frm .join_list dd input[name=gender]+label{}
+#wrap main #join_frm .join_list dd input[name=gender] {
+    display: none;
+}
+#wrap main #join_frm .join_list dd input[name=gender]:checked+label {
+    background-image: url(../images/check_after.svg);
+}
+#wrap main #join_frm .join_list dd input[name=gender]+label{
+    background-image: url(../images/check_before.svg);
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding-left: 19px;
+}
+#wrap main #join_frm .join_list dd input[name=gender]+label:nth-child(2) {
+    margin-left: 52px;
+    line-height: var(--height-button);
+}
 /* ------------------------------생년월일 */
-#wrap main #join_frm .join_list dd .birthday {}
-#wrap main #join_frm .join_list dd .birthday li {}
-#wrap main #join_frm .join_list dd .birthday li input[name*=user] {}
+#wrap main #join_frm .join_list dd .birthday {
+    border:1px solid var(--color-primary);
+    width: 300px; height: 40px;
+    display: flex;/* 자식 li*3 옆으로 정렬하기 위한 flex */
+    align-items: center; justify-content: center; border-radius: var(--radius-xs);
+}
+#wrap main #join_frm .join_list dd .birthday li {
+    display: flex; align-items: center;/* 자식 input+after 옆으로 정렬하기 위한 flex */
+}
+#wrap main #join_frm .join_list dd .birthday li::after {
+    content: "/";
+    margin:0 12px;
+    font-size:var(--font-size-xs);
+}
+#wrap main #join_frm .join_list dd .birthday li:nth-child(3)::after{display: none;}
+#wrap main #join_frm .join_list dd .birthday li input[name*=user] {font-size: var(--font-size-xs);}
+#wrap main #join_frm .join_list dd .birthday li input[name*=y] {width: 31px; }
+#wrap main #join_frm .join_list dd .birthday li input[name*=m] {width: 21px;}
+#wrap main #join_frm .join_list dd .birthday li input[name*=d] {width: 17px;}
 /* ------------------------------가입버튼 */
 #wrap main #join_frm .join_list + p{}
-#wrap main #join_frm .join_list + p #join_btn {} 
+#wrap main #join_frm .join_list + p #join_btn {
+    background-color: var(--color-primary);
+    color:var(--bg-basic);
+    width: var(--width-button-lg);
+    height:var(--height-button);
+    border-radius: var(--radius-xs);
+    font-size: var(--font-size-xs);
+    margin:0 auto; display: block;
+} 
