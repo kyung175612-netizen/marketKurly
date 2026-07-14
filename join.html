@@ -7,9 +7,10 @@
     <meta name="keywords" content="">
     <title>회원가입 | 마켓컬리</title>
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="./style/reset.css">
-    <link rel="stylesheet" href="./style/index.css">
-    <link rel="stylesheet" href="./style/join.css">
+    <link rel="stylesheet" href="./style/reset.css"><!-- 초기화 -->
+    <link rel="stylesheet" href="./style/var.css"><!-- 변수생성 -->
+    <link rel="stylesheet" href="./style/index.css"><!-- 디자인1 -->
+    <link rel="stylesheet" href="./style/join.css"><!-- 디자인2 -->
     <script src="./scripts/join.js"></script>
 </head>
 <body>
@@ -102,6 +103,15 @@
                         <label for="female">여자</label>
                         <input type="radio" name="gender" vaule="gender_none" id="gender_none">
                         <label for="gender_none">선택안함</label>
+                    </dd>
+                    <!-- 생년월일 -->
+                    <dt>생년월일</dt>
+                    <dd>
+                        <ul class="birthday">
+                            <li><input type="text" name="user_year" id="user_year" placeholder="YYYY"></li>
+                            <li><input type="text" name="user_month" id="user_month" placeholder="MM"></li>
+                            <li><input type="text" name="user_day" id="user_day" placeholder="DD"></li>
+                        </ul>
                     </dd>
                 </dl>
                 <p><button type="button" id="join_btn">가입하기</button></p>

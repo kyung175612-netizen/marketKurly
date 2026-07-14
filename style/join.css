@@ -1,0 +1,39 @@
+/* join.css */
+#wrap main {}
+#wrap main h1 {}
+#wrap main #join_frm {}
+/* ------------------------------회원가입약관 */
+#wrap main #join_frm .law {}
+#wrap main #join_frm .law h2 {}
+#wrap main #join_frm .law dl {}
+#wrap main #join_frm .law dl dt {}
+#wrap main #join_frm .law dl dt dd {}
+/* ------------------------------회원가입정보 */
+#wrap main #join_frm .join_list {}
+#wrap main #join_frm .join_list dt {}
+#wrap main #join_frm .join_list dt .important {} /* 필수표시 */
+#wrap main #join_frm .join_list dd {}
+/* ------------------------------아이디, 비밀번호 확인 */
+#wrap main #join_frm .join_list dd #id  {}
+#wrap main #join_frm .join_list dd #double_check  {}
+#wrap main #join_frm .join_list dd #secret  {}
+/* ------------------------------이름~이메일 */
+#wrap main #join_frm .join_list dd #name  {}
+#wrap main #join_frm .join_list dd #mail  {}
+/* ------------------------------휴대폰 */
+#wrap main #join_frm .join_list dd #telecom  {}
+#wrap main #join_frm .join_list dd #phnumber  {}
+#wrap main #join_frm .join_list dd #one_num  {}
+/* ------------------------------주소 */
+#wrap main #join_frm .join_list dd .address  {}
+#wrap main #join_frm .join_list dd p  {}
+/* ------------------------------성별 */
+#wrap main #join_frm .join_list dd input[name=gender] {}
+#wrap main #join_frm .join_list dd input[name=gender]+label{}
+/* ------------------------------생년월일 */
+#wrap main #join_frm .join_list dd .birthday {}
+#wrap main #join_frm .join_list dd .birthday li {}
+#wrap main #join_frm .join_list dd .birthday li input[name*=user] {}
+/* ------------------------------가입버튼 */
+#wrap main #join_frm .join_list + p{}
+#wrap main #join_frm .join_list + p #join_btn {} 
